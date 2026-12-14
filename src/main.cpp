@@ -13,10 +13,14 @@ static void showTheFact(std::string txt) {
 class $modify(MyMenuLayer, MenuLayer) {
 
     void onFactsButton(CCObject*) {
+         auto fact = gd_facts::getRandomFact();
 
-        std::string f = getRandomFact();
-        showTheFact(f);
-    }
+    FLAlertLayer::create(
+        "Random Fact",
+        fact.c_str(),
+        "OK"
+    )->show();
+}
 
     bool init() {
         if(!MenuLayer::init()) return false;
