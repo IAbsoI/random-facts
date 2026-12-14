@@ -25,7 +25,7 @@ class $modify(MyMenuLayer, MenuLayer) {
     bool init() {
         if(!MenuLayer::init()) return false;
 
-        auto the_icon = CircleButtonSprite::createWithSpriteFrameName(
+        auto the_icon = CircleButtonSprite::createWithSprite(
             "facts-icon.png"_spr, 1.f,
             CircleBaseColor::Green,
             CircleBaseSize::MediumAlt
