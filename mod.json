@@ -1,14 +1,19 @@
 {
-	"geode": "6.1.0",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "abso.random-facts",
-	"name": "Random GD Facts",
-	"version": "1.0.0",
-	"developer": "Abso",
-	"description": "Just a mod that give gd facts"
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "abso.random-facts",
+    "name": "Random GD Facts",
+    "version": "1.0.1",
+    "developer": "Abso",
+    "description": "Just a mod that gives GD facts",
+    "resources": {
+        "sprites": [
+            "resources/facts-icon.png"
+        ]
+    }
 }
