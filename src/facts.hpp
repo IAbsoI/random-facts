@@ -11,7 +11,7 @@ inline const std::vector<std::string> FACTS = {
     "Geometry Dash was released in 2013!",
     "RobTop's real name is Robert Topala",
     "Geometry Dash originally launched on mobile devices before PCs",
-    "Place Holder"
+    "Placeholder"
 };
 
 inline std::string getRandomFact() {
