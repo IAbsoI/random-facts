@@ -1,3 +1,3 @@
-# Template Mod
+# GD Facts
 
-Edit about.md to change this
+just gd facts, nothing else...
